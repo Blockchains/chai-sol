@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("9UZ8YFVGhZ5UBx9U8g7EzFjFCyP4P1g15UBdEpT82P1M"); // Placeholder ID
+declare_id!("GAcuMm4XqrtJt1kystu9KW4469AxLiAn9FZVWHqEeTUM"); // Placeholder ID
 
 #[program]
 pub mod registry {

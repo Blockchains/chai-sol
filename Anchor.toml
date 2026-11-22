@@ -5,12 +5,12 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-escrow = "DKEbMD61G68RhqK37Z7Sxkf7NeuQ6WGm3q4PsA4j5kpK"
-registry = "9UZ8YFVGhZ5UBx9U8g7EzFjFCyP4P1g15UBdEpT82P1M"
+escrow = "CQqgtsACsFesmbknHo4GHXLFzPDGX6mcHsGxXsrcuBzQ"
+registry = "GAcuMm4XqrtJt1kystu9KW4469AxLiAn9FZVWHqEeTUM"
 
 [programs.devnet]
-escrow = "DKEbMD61G68RhqK37Z7Sxkf7NeuQ6WGm3q4PsA4j5kpK"
-registry = "9UZ8YFVGhZ5UBx9U8g7EzFjFCyP4P1g15UBdEpT82P1M"
+escrow = "CQqgtsACsFesmbknHo4GHXLFzPDGX6mcHsGxXsrcuBzQ"
+registry = "GAcuMm4XqrtJt1kystu9KW4469AxLiAn9FZVWHqEeTUM"
 
 [registry]
 url = "https://api.apr.dev"
